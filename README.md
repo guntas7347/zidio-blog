@@ -8,8 +8,8 @@ This project was developed during the **Zidio Group 16 Training Internship**. It
 
 ## 👨‍💻 Team Members
 
-- **Guntas** – Full Stack Developer  
-- **Shetty** – Frontend Developer
+- **Guntas Singh** – Full Stack Developer  
+- **Pruthvi P Shetty** – Frontend Developer
 
 ## 🛠️ Technologies Used
 
